@@ -1,10 +1,10 @@
 app-id: io.github.softfever.OrcaSlicer
 runtime: org.gnome.Platform
-runtime-version: "47"
+runtime-version: "48"
 sdk: org.gnome.Sdk
 command: entrypoint
 separate-locales: true
-rename-icon: OrcaSlicer 
+rename-icon: OrcaSlicer
 finish-args:
   - --share=ipc
   - --socket=x11
@@ -56,7 +56,7 @@ modules:
         url: https://github.com/KDE/extra-cmake-modules
         tag: v5.249.0
     cleanup:
-      - / 
+      - /
 
   - name: libspnav
     sources:
@@ -137,7 +137,7 @@ modules:
       - /app/include
       - "*.a"
       - "*.la"
-    
+
     sources:
       # -
       # Section bellow fetches all OrcaSlicer dependencies before the build process and stores them in external-packages/*/* .
@@ -257,7 +257,7 @@ modules:
         dest: external-packages/libnoise
         sha256: 96ffd6cc47898dd8147aab53d7d1b1911b507d9dbaecd5613ca2649468afd8b6
 
-  - name: OrcaSlicer 
+  - name: OrcaSlicer
     buildsystem: simple
     build-commands:
       - |
